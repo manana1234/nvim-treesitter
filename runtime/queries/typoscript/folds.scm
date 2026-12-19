@@ -8,4 +8,7 @@
 
 (import)+ @fold
 
-(comment)+ @fold
+[
+  (comment)+
+  (single_line_comment)+
+] @fold

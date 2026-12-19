@@ -1,5 +1,4 @@
 [
-  (comment)+
   (arguments)
   (for_in_statement)
   (for_statement)
@@ -23,4 +22,9 @@
   (object)
   (generator_function)
   (generator_function_declaration)
+] @fold
+
+[
+  (comment)+
+  (html_comment)+
 ] @fold

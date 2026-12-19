@@ -1,5 +1,3 @@
-(comment)+ @fold
-
 (pod) @fold
 
 ; fold the block-typed package and class statements only
@@ -34,3 +32,5 @@
   (anonymous_array_expression)
   (anonymous_hash_expression)
 ] @fold
+
+(comment)+ @fold
